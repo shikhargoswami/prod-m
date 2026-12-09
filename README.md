@@ -71,11 +71,20 @@ Aim for a PM role at a product company in India within 6–12 months. That can b
 
 PM impact is the *product* of seven pillars, not their sum. If any one is zero, the whole result is zero.
 
-```latex
+```math
 \text{PM impact} = \text{Strategy} \times \text{Discovery} \times \text{Design} \times \text{Technical} \times \text{Metrics} \times \text{Execution} \times \text{Influence}
 ```
 
-&#91;embedded content: The PM loop · 7 pillars, each feeding the next\]
+```mermaid
+flowchart LR
+  P1["1 Strategy<br/>Where do we compete?"] --> P2
+  P2["2 Discovery<br/>Whose problem is it?"] --> P3
+  P3["3 Design<br/>What do we build?"] --> P4
+  P4["4 Technical<br/>What does it cost?"] --> P5
+  P5["5 Metrics<br/>Did it work?"] --> P6
+  P6["6 Execution<br/>How do we ship it?"] --> P7
+  P7["7 Influence<br/>Who has to agree?"] --> P1
+```
 
 **Why the pillars are MECE.** Every product bet goes through the same seven questions, one after another. Where do we compete? Whose problem is it? What do we build? What does it cost? Did it work? How do we ship it? Who has to agree? Each pillar answers exactly one of them, at a different level: market, user, solution, system, evidence, delivery, people. No two pillars answer the same question, and none of the questions is left unanswered.
 
@@ -90,148 +99,20 @@ PM impact is the *product* of seven pillars, not their sum. If any one is zero, 
 
 Each pillar has the same parts. **Atomic truth** is the one fact it rests on. **Build-up** goes from that fact to how experts actually work. Then come **failure modes**, a **checklist** you can run, a **drill** that produces something, and a **bridge** to the next pillar.
 
-### Pillar 1 — Strategy: where to play and why you win
+| # | Pillar | Days | The question it answers |
+| --- | --- | --- | --- |
+| 1 | [Strategy](pillars/01-strategy.md) | 2–4 | Where do we compete? |
+| 2 | [Discovery](pillars/02-discovery.md) | 5–7 | Whose problem is it? |
+| 3 | [Design](pillars/03-solution-design.md) | 8–12 | What do we build? |
+| 4 | [Technical](pillars/04-technical-fluency.md) | 13–14 | What does it cost? |
+| 5 | [Metrics](pillars/05-metrics-and-experimentation.md) | 15–18 | Did it work? |
+| 6 | [Execution](pillars/06-execution-and-delivery.md) | 19–20 | How do we ship it? |
+| 7 | [Influence](pillars/07-influence-and-communication.md) | 21–22 | Who has to agree? |
 
-**Atomic truth:** A product survives only if it creates value for users, keeps part of that value as revenue, and competitors can't easily copy it.
+## Using this repo
 
-**Build-up**
-
-1. **Money flow.** Write the revenue equation for the business before anything else.
-   - Ads (Meta, YouTube): Revenue = DAU × sessions per user × ads per session × price per ad.
-   - Subscription (Netflix): Revenue = subscribers × ARPU, and LTV = ARPU × gross margin ÷ monthly churn.
-   - Marketplace or SaaS (Zepto, Slack): GMV × take rate, or seats × price × net revenue retention.
-2. **Moats.** The ways to be hard to copy are network effects, switching costs, scale economies, brand, counter-positioning, a cornered resource and process power (Helmer's 7 Powers). Name the one your product is building.
-3. **Product strategy as a hypothesis.** Use Gibson Biddle's DHM test: does this *Delight* customers, in *Hard-to-copy*, *Margin-enhancing* ways? A strategy is a small set of bets that pass all three.
-4. **The cascade.** Mission → vision (3–5 years) → strategy (the bets) → goals (metrics) → roadmap (sequence) → backlog. Every item on a lower level must trace back to the one above.
-
-**Failure modes:** a strategy that is really a feature list. Copying the market leader with no hard-to-copy angle. Ignoring how the business makes money. Trying to win every segment at once.
-
-**Checklist:** In one sentence each: who is the customer, what job they need done, why us, why now, how we make money, and what is hard to copy. If any answer is vague, the strategy is vague.
-
-**Drill:** Write a one-page strategy for Netflix's ad tier, or for a B2B SaaS product you know well. Include the revenue equation, the moat, three DHM-tested bets and what you will *not* do.
-
-**Bridge:** Strategy picks the arena. To win in it, you need the user's real problem, not the one you assume → Pillar 2.
-
-### Pillar 2 — Customer and problem discovery
-
-**Atomic truth:** People don't want your product. They want to make progress in some situation, and they "hire" whatever gets them there (jobs to be done). What people say about the future is unreliable. Only past behaviour counts as evidence.
-
-**Build-up**
-
-1. **Segment.** Find who has the problem most severely and most often, and has the money to solve it. Opportunity ≈ reach × frequency × severity × willingness to pay.
-2. **Interview.** Talk about their life, not your idea. Ask about specific past events, not hypotheticals. Listen far more than you talk. Core questions: *What's the hardest part of X? Tell me about the last time it happened. Why was it hard? What have you tried? What don't you like about those solutions?*
-3. **Frame the problem.** \[User\] is trying to \[job\] because \[motivation\], but today \[obstacle\], which costs them \[time, money or risk\]. If you can't fill each bracket with evidence, you don't understand the problem yet.
-4. **Structure discovery.** Use Teresa Torres's opportunity solution tree: one outcome metric → opportunities (user needs) → candidate solutions → the cheapest test of each.
-
-**Failure modes:** asking "would you use this?". Interviewing friends. Pitching inside an interview. Treating the loudest customer as the most common one. Opening with a solution.
-
-**Checklist:** 5 or more interviews per segment. At least 3 specific past stories per interview. Synthesis on one page with quotes, patterns and the top three opportunities ranked by size.
-
-**Drill:** Interview 5 real users of one product, such as quick-commerce shoppers or small-business owners using a B2B app. Build the opportunity solution tree.
-
-**Bridge:** Discovery tells you which problem is worth solving. Next you design the solution → Pillar 3.
-
-### Pillar 3 — Solution design and product sense
-
-**Atomic truth:** Value only appears when someone uses the product. A solution is good when it gets the user from the trigger to the outcome with the least effort and the most confidence. Behaviour = motivation × ability × prompt (Fogg), so a design must raise one of these without lowering another.
-
-**Build-up**
-
-1. **Diverge.** Generate 10 or more solutions across different types: remove a step, automate it, add information, add a social element, change the incentive, change the channel.
-2. **Converge.** Score each one with RICE: (reach × impact × confidence) ÷ effort. Pick one, and write down why you rejected the runner-up.
-3. **Four risks (Cagan).** Value: will they want it? Usability: can they use it? Feasibility: can we build it? Viability: does it work for the business? Your MVP tests whichever risk is largest, at the lowest cost.
-4. **Design the flow.** Map the entry point, the happy path, the empty state, errors and edge cases. Apply UX laws, for example Hick's law: more choices means slower decisions.
-5. **Specify.** A PRD contains the problem, goals and non-goals, users, user stories with acceptance criteria, success metrics and guardrails, risks and open questions. It does not specify how the code should be written.
-
-**Interview form (Google and Meta product sense):** clarify the goal → pick a user segment → list pain points and rank them → propose 3 solutions and rank them → define the MVP → set metrics → name risks. Spend most of the time on the segment and the ranking, because that is where judgment shows.
-
-**Failure modes:** a pile of loosely related features. Designing for yourself. An MVP that is really a small version of the full product. No edge cases.
-
-**Checklist:** Does the solution trace to the #1 opportunity from Pillar 2? Does the MVP test one named risk? Does every requirement have acceptance criteria?
-
-**Drill:** A two-page PRD and a clickable Figma prototype for the top opportunity, shown to 3 users.
-
-**Bridge:** A design you can't build cheaply is worth nothing. You need to understand what building it costs → Pillar 4.
-
-### Pillar 4 — Technical fluency, including AI
-
-**Atomic truth:** All software is data moving between clients, servers and storage. Every feature costs engineering time, latency, running cost and added complexity. A PM who can't see those costs can't make good trade-offs.
-
-**Build-up**
-
-1. **Anatomy.** Client (app or web) → API → services → database. Add a cache for speed, a queue for work that can wait, and third-party services for what you buy instead of build. Be able to draw this for any app you use.
-2. **The cost of a feature.** It depends on the number of systems touched, new data stored, external dependencies and the scale it must handle. Ask your engineers: "What is the hardest part? What would make this 10× cheaper?"
-3. **Instrumentation.** If no event is logged, you can't measure the feature. Specify the events and their properties in the PRD, before anyone builds anything.
-4. **AI and LLMs.** Know tokens, context windows, latency and cost per call, hallucination, and how evals work. Use AI where the task can tolerate probabilistic answers and has data to learn from. Avoid it where one wrong answer is very costly. Meta now runs an AI product sense round in which candidates build a working prototype live, so build things yourself.
-5. **Working with engineers.** You own the *what* and the *why*. Engineers own the *how*. Bring trade-offs to them as questions, not decisions.
-
-**Failure modes:** dictating the implementation. Underestimating integration work. Shipping without instrumentation. Saying "just add AI" with no eval plan.
-
-**Checklist:** For any feature, can you name the systems it touches, the data it writes, the events it logs and its biggest technical risk?
-
-**Drill:** Draw the architecture of a quick-commerce order flow. Write an API contract for your capstone feature. Build a working AI prototype with an LLM API or a no-code tool.
-
-**Bridge:** Once it ships, you need to know whether it worked → Pillar 5.
-
-### Pillar 5 — Metrics and experimentation
-
-**Atomic truth:** Every product decision is a bet. A metric is how you find out whether the bet paid off. A number with no counterfactual can't show cause and effect. This pillar is your strongest starting point, because of your SQL, Python and Power BI work.
-
-**Build-up**
-
-1. **North star metric.** One number that measures the value users get and that leads to revenue. Examples: Airbnb nights booked, Spotify time spent listening, a SaaS product's weekly active accounts doing the core action.
-2. **Metric tree.** Break the north star into inputs: users × frequency × depth. Then break each of those into levers a team can move. Add guardrails, metrics that must not get worse, such as latency, complaints or cancellations.
-3. **Funnels and retention.** Funnel conversion at each step. Retention curves by cohort, which should flatten if the product is valuable. Google's HEART framework covers happiness, engagement, adoption, retention and task success, each with goals → signals → metrics.
-4. **A/B tests.** Hypothesis → unit of randomisation → primary and guardrail metrics → minimum detectable effect → sample size and duration → run with no peeking → check sample ratio mismatch → decide. Watch for novelty effects and network effects, where users in different groups affect each other.
-5. **Diagnosing a metric drop.** First check data and instrumentation, since tracking bugs are common. Then check whether it is internal (a release) or external (a season, a competitor, an outage). Then segment by platform, region, app version and new versus returning users, until one segment explains it.
-
-**Failure modes:** vanity metrics such as downloads. Twelve "key" metrics. Peeking at test results. Shipping a win that broke a guardrail.
-
-**Checklist:** One north star, a tree of 3–5 input metrics, 2 guardrails, and a test plan with sample size calculated.
-
-**Drill:** Build a metric tree and SQL queries for your capstone. Practice two "metric X dropped 10%, find out why" cases out loud.
-
-**Bridge:** Knowing what to build and how to measure it means nothing if it never ships → Pillar 6.
-
-### Pillar 6 — Execution and delivery
-
-**Atomic truth:** Value delivered = value of the plan × probability it ships × speed. Uncertainty kills all three. Planning exists to reduce uncertainty early, while changes are still cheap.
-
-**Build-up**
-
-1. **Roadmap.** A roadmap is a sequence of bets tied to outcomes: now, next, later. It is not a list of features with promised dates.
-2. **Scope by appetite.** Fix the time and let scope flex (Basecamp's Shape Up). Decide in advance what you will cut if time runs short.
-3. **Plan for risk.** Run a pre-mortem: "It's launch day and this failed. Why?" Map dependencies. Sort your own tasks with Shreyas Doshi's LNO framework: leverage, neutral and overhead tasks each get a different level of effort.
-4. **Cadence.** Sprint planning, acceptance criteria, a definition of done, demos. Use as much process as reduces risk and no more.
-5. **Launch.** Behind a feature flag, with a staged rollout (1% → 10% → 50% → 100%) and a kill switch. Prepare support and sales, then hold a post-launch review against the success metrics.
-
-**Failure modes:** saying yes to everything. Treating "deployed" as "launched". Fixing an execution problem that is really a strategy problem. Status updates that hide risk.
-
-**Checklist:** For any project: the outcome metric, the appetite, the cut list, the top 3 risks with owners, the rollout plan and the date of the review.
-
-**Drill:** Write a pre-mortem and a launch plan for your capstone.
-
-**Bridge:** None of this happens unless people who don't report to you agree to it → Pillar 7.
-
-### Pillar 7 — Influence and communication
-
-**Atomic truth:** A PM is responsible for outcomes without having authority over the people who deliver them. Your only currency is trust. Maister's trust equation: trust = (credibility + reliability + intimacy) ÷ self-orientation.
-
-**Build-up**
-
-1. **Stakeholder map.** Plot people by power × interest. Write down what each one wants. Engineers want clarity and good problems, designers want craft, sales wants wins, leaders want outcomes.
-2. **Writing.** Put the answer first (Minto's pyramid principle). For a new product, write an Amazon-style PR/FAQ: the press release on launch day, then the hard questions. Write it before you build.
-3. **Decisions.** Assign roles: driver, approver, contributors, informed (DACI). Separate one-way-door decisions (slow, careful) from two-way-door decisions (fast). When you disagree but lose, commit fully.
-4. **Saying no.** Tie every no to the strategy and the metric: "Not now, because it doesn't move X. Here's what would change my mind."
-5. **Behavioural stories.** Use STAR plus a metric. Have 6 ready: conflict, failure, influence without authority, a hard prioritisation call, a data-driven decision, and ambiguity.
-
-**Failure modes:** acting as "the decider". Vague documents. Surprising stakeholders in meetings. Keeping information to yourself.
-
-**Checklist:** Before any big meeting, has every decision-maker seen the document and raised objections one-on-one?
-
-**Drill:** Write a PR/FAQ for your capstone and six STAR stories from SanDisk, Western Digital and your own products.
-
-**Bridge back to Pillar 1:** Alignment earns you the trust to set the next strategy. The loop then starts again, with more scope.
+- Work each pillar file top to bottom. Tick its checklist only when you can do every item without notes.
+- Put drill outputs and capstone artefacts in `capstone/pNN/`, and commit as you go. The git history is your proof of work.
 
 ## 30-day plan
 
@@ -250,7 +131,7 @@ One capstone product runs through all 30 days. Each pillar adds a piece of it, s
 | 9 | 3 Design | Laws of UX (site) | User flow with empty, error and edge states |
 | 10 | 3 Design | Figma beginner tutorial | Wireframes for the flow |
 | 11 | 3 Design | — | Two-page PRD |
-| 12 | 3 Design | — | Recorded product sense mock #1. Score it against the Pillar 3 interview structure |
+| 12 | 3 Design | — | Recorded product sense mock #1. Score it against the [Pillar 3](pillars/03-solution-design.md) interview structure |
 | 13 | 4 Technical | ByteByteGo videos on APIs, databases and caching | Architecture sketch, API contract and event-logging spec for the capstone |
 | 14 | 4 Technical | Karpathy, "Intro to Large Language Models" | Working AI prototype for the capstone, tested with 3 users |
 | 15 | 5 Metrics | YC, "How to Set KPIs and Goals" (Cheung) + HEART paper | North star, metric tree and guardrails |
