@@ -2,6 +2,8 @@
 
 # Pillar 7 (days 21–22) — Influence and communication
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** A PM is responsible for outcomes without having authority over the people who deliver them. Your only currency is trust. Maister's trust equation: trust = (credibility + reliability + intimacy) ÷ self-orientation.
 
 **Build-up**

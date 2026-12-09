@@ -2,6 +2,8 @@
 
 # Pillar 4 (days 13–14) — Technical fluency, including AI
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** All software is data moving between clients, servers and storage. Every feature costs engineering time, latency, running cost and added complexity. A PM who can't see those costs can't make good trade-offs.
 
 **Build-up**

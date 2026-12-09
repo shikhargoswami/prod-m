@@ -2,6 +2,8 @@
 
 # Pillar 6 (days 19–20) — Execution and delivery
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** Value delivered = value of the plan × probability it ships × speed. Uncertainty kills all three. Planning exists to reduce uncertainty early, while changes are still cheap.
 
 **Build-up**

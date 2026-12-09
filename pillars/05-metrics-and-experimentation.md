@@ -2,6 +2,8 @@
 
 # Pillar 5 (days 15–18) — Metrics and experimentation
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** Every product decision is a bet. A metric is how you find out whether the bet paid off. A number with no counterfactual can't show cause and effect. This pillar is your strongest starting point, because of your SQL, Python and Power BI work.
 
 **Build-up**

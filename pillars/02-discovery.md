@@ -2,6 +2,8 @@
 
 # Pillar 2 (days 5–7) — Customer and problem discovery
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** People don't want your product. They want to make progress in some situation, and they "hire" whatever gets them there (jobs to be done). What people say about the future is unreliable. Only past behaviour counts as evidence.
 
 **Build-up**

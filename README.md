@@ -101,6 +101,7 @@ Each pillar has the same parts. **Atomic truth** is the one fact it rests on. **
 
 | # | Pillar | Days | The question it answers |
 | --- | --- | --- | --- |
+| 0 | [Orientation](pillars/00-orientation.md) | 1 | Why does a PM exist at all? |
 | 1 | [Strategy](pillars/01-strategy.md) | 2–4 | Where do we compete? |
 | 2 | [Discovery](pillars/02-discovery.md) | 5–7 | Whose problem is it? |
 | 3 | [Design](pillars/03-solution-design.md) | 8–12 | What do we build? |
@@ -108,6 +109,8 @@ Each pillar has the same parts. **Atomic truth** is the one fact it rests on. **
 | 5 | [Metrics](pillars/05-metrics-and-experimentation.md) | 15–18 | Did it work? |
 | 6 | [Execution](pillars/06-execution-and-delivery.md) | 19–20 | How do we ship it? |
 | 7 | [Influence](pillars/07-influence-and-communication.md) | 21–22 | Who has to agree? |
+
+Orientation and Pillar 1 are full level-by-level lessons. Pillars 2–7 are summaries for now.
 
 ## Using this repo
 

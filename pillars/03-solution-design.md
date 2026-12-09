@@ -2,6 +2,8 @@
 
 # Pillar 3 (days 8–12) — Solution design and product sense
 
+> **Status:** summary lesson. The full level-by-level lesson (like [Orientation](00-orientation.md) and [Pillar 1](01-strategy.md)) is still to be written.
+
 **Atomic truth:** Value only appears when someone uses the product. A solution is good when it gets the user from the trigger to the outcome with the least effort and the most confidence. Behaviour = motivation × ability × prompt (Fogg), so a design must raise one of these without lowering another.
 
 **Build-up**
